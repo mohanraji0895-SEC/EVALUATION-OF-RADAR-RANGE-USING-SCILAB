@@ -9,25 +9,41 @@ range at which a radar can detect a target.
 # Procedure 
 1. Set Up the Environment: Ensure that SCILAB is installed and properly configured on your system.
 
+
 2. Open SCILAB: Launch SCILAB and open the SciNotes editor to write the program.
+
 
 3. Define the Radar Range Equation: Use the radar range equation to calculate the maximum detection range of the radar system.
 
+
 4. Initialize Input Parameters: Define the radar system parameters such as transmitted power, transmitter gain, receiver gain, radar frequency, radar cross-section and minimum detectable power.
+
 
 5. Calculate Wavelength: Calculate the wavelength of the transmitted signal using the radar frequency and the speed of light.
 
+
 6. Calculate Maximum Radar Range: Substitute the given parameters into the radar range equation and calculate the maximum detection range.
+
 
 7. Execute the Program: Run the SCILAB program and observe the calculated radar range.
 
+
 8. Display the Output: Display the maximum radar detection range in metres or kilometres.
 
+
 9. Verify the Result: Analyse the output and study the effect of different radar parameters on the maximum detection range.
-# TABULATION 
+# TABULATION
 
-# MODEL GRAPH 
+![Tabulation](tabulation.jpg)
 
-# CALCULATION 
+# MODEL GRAPH
+
+![Model Graph](model-graph.jpg)
+
+# CALCULATION
+
+![Calculation](tabulation.jpg)
 
 # RESULT
+
+![Result](result.jpg)
